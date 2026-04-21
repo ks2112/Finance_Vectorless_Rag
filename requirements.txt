@@ -1,0 +1,5 @@
+llama-index
+llama-index-llms-openai
+flask
+pypdf
+dotenv
